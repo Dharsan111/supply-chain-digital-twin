@@ -1,0 +1,51 @@
+order_id,product_id,warehouse,destination,priority,estimated_days,delay_days,status
+1,4,Delhi,Delhi,High,2,1,On-Time
+2,2,Mumbai,Mumbai,Normal,4,3,Delayed
+3,1,Delhi,Delhi,High,2,3,Delayed
+4,2,Mumbai,Chennai,Normal,4,4,Critical Delay
+5,3,Mumbai,Mumbai,High,2,3,Delayed
+6,5,Delhi,Delhi,Normal,4,2,Delayed
+7,1,Mumbai,Mumbai,Normal,4,3,Delayed
+8,1,Mumbai,Chennai,High,2,7,Critical Delay
+9,5,Chennai,Chennai,Normal,4,3,Delayed
+10,4,Mumbai,Mumbai,Normal,4,0,On-Time
+11,3,Mumbai,Mumbai,Normal,4,0,On-Time
+12,3,Delhi,Delhi,Normal,4,3,Delayed
+13,1,Delhi,Delhi,Normal,4,3,Delayed
+14,4,Mumbai,Chennai,High,2,6,Critical Delay
+15,4,Mumbai,Chennai,High,2,6,Critical Delay
+16,1,Delhi,Delhi,Normal,4,3,Delayed
+17,4,Mumbai,Chennai,Normal,4,4,Critical Delay
+18,5,Chennai,Chennai,High,2,1,On-Time
+19,1,Mumbai,Chennai,Normal,4,6,Critical Delay
+20,5,Mumbai,Mumbai,High,2,3,Delayed
+21,3,Delhi,Delhi,Normal,4,1,On-Time
+22,3,Delhi,Delhi,Normal,4,2,Delayed
+23,1,Mumbai,Mumbai,High,2,3,Delayed
+24,1,Delhi,Delhi,Normal,4,2,Delayed
+25,2,Mumbai,Delhi,Normal,4,5,Critical Delay
+26,5,Delhi,Delhi,High,2,1,On-Time
+27,2,Mumbai,Delhi,Normal,4,6,Critical Delay
+28,4,Mumbai,Mumbai,High,2,3,Delayed
+29,1,Delhi,Delhi,Normal,4,3,Delayed
+30,5,Delhi,Delhi,Normal,4,0,On-Time
+31,4,Mumbai,Chennai,High,2,7,Critical Delay
+32,1,Delhi,Delhi,Normal,4,3,Delayed
+33,1,Delhi,Delhi,High,2,0,On-Time
+34,1,Delhi,Delhi,Normal,4,0,On-Time
+35,2,Mumbai,Delhi,High,2,6,Critical Delay
+36,1,Delhi,Delhi,High,2,3,Delayed
+37,2,Mumbai,Delhi,Normal,4,3,Delayed
+38,3,Mumbai,Mumbai,Normal,4,1,On-Time
+39,2,Mumbai,Chennai,Normal,4,7,Critical Delay
+40,1,Mumbai,Mumbai,Normal,4,3,Delayed
+41,3,Chennai,Chennai,Normal,4,1,On-Time
+42,2,Mumbai,Chennai,Normal,4,7,Critical Delay
+43,2,Mumbai,Chennai,Normal,4,5,Critical Delay
+44,4,Mumbai,Mumbai,High,2,2,Delayed
+45,5,Chennai,Chennai,Normal,4,3,Delayed
+46,2,Mumbai,Mumbai,Normal,4,2,Delayed
+47,1,Mumbai,Chennai,Normal,4,5,Critical Delay
+48,4,Delhi,Delhi,High,2,1,On-Time
+49,1,Mumbai,Mumbai,High,2,2,Delayed
+50,3,Mumbai,Mumbai,Normal,4,2,Delayed
